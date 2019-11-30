@@ -1,4 +1,4 @@
-Welcome to the Javascript.gov wiki!
+/://;
 https://Go to Governmental Official Records
            Manual Page-Gov-(1) Line 165/215 (END) (Help-[H] Quit-[QI])
 ;//
